@@ -14,8 +14,7 @@ function App() {
 
   const [loading, setLoading] = useState(false);
 
-  const API_URL =
-  "https://your-render-backend.onrender.com";
+  const API_URL = "https://ai-study-buddy-api-ht7r.onrender.com";
 
   const getFormData = () => {
     const formData = new FormData();
