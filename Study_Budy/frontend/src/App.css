@@ -1,0 +1,368 @@
+/* =========================
+GLOBAL STYLES
+========================= */
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+
+  font-family: "Segoe UI", sans-serif;
+
+  background: linear-gradient(
+    135deg,
+    #020617,
+    #0f172a,
+    #111827
+  );
+
+  color: white;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* =========================
+MAIN CONTAINER
+========================= */
+
+.app-container {
+  min-height: 100vh;
+  max-width: 1400px;
+  margin: auto;
+  padding: 40px;
+  text-align: center;
+}
+
+/* =========================
+TITLE
+========================= */
+
+.title {
+  font-size: 4.5rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+  line-height: 1.2;
+
+  background: linear-gradient(
+    90deg,
+    #60a5fa,
+    #818cf8,
+    #a855f7
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+
+  text-shadow: 0 0 30px rgba(96, 165, 250, 0.25);
+}
+
+.subtitle {
+  color: #94a3b8;
+  font-size: 1.1rem;
+  margin-bottom: 35px;
+}
+
+/* =========================
+FILE INPUT
+========================= */
+
+.file-input {
+  color: white;
+  margin-bottom: 25px;
+}
+
+.file-input::-webkit-file-upload-button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.file-input::-webkit-file-upload-button:hover {
+  background: #1d4ed8;
+}
+
+/* =========================
+BUTTONS
+========================= */
+
+.button-group {
+  margin-top: 20px;
+  margin-bottom: 35px;
+}
+
+button {
+  padding: 12px 22px;
+  margin: 6px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #2563eb;
+  color: white;
+
+  cursor: pointer;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+
+  background: #1d4ed8;
+
+  box-shadow: 0 6px 20px
+    rgba(37, 99, 235, 0.4);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =========================
+SPECIAL BUTTONS
+========================= */
+
+.copy-btn {
+  background: #059669;
+}
+
+.copy-btn:hover {
+  background: #047857;
+}
+
+.download-btn {
+  background: #7c3aed;
+}
+
+.download-btn:hover {
+  background: #6d28d9;
+}
+
+.clear-btn {
+  background: #dc2626;
+}
+
+.clear-btn:hover {
+  background: #b91c1c;
+}
+
+.action-buttons {
+  margin-bottom: 20px;
+}
+
+/* =========================
+LOADING
+========================= */
+
+.loading {
+  margin-top: 20px;
+  color: #60a5fa;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* =========================
+SECTION TITLES
+========================= */
+
+.section-title {
+  margin-top: 50px;
+  margin-bottom: 20px;
+
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+/* =========================
+RESULT BOX
+========================= */
+
+.result-box {
+  max-width: 1100px;
+  margin: 20px auto;
+
+  text-align: left;
+  line-height: 1.9;
+
+  background: rgba(
+    17,
+    24,
+    39,
+    0.75
+  );
+
+  backdrop-filter: blur(12px);
+
+  padding: 30px;
+
+  border-radius: 18px;
+
+  border: 1px solid
+    rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 0 25px rgba(0, 0, 0, 0.3),
+    inset 0 0 10px
+      rgba(255, 255, 255, 0.03);
+
+  overflow-wrap: break-word;
+}
+
+/* =========================
+RESULT BOX COLORS
+========================= */
+
+.summary-box {
+  border-left: 6px solid #3b82f6;
+}
+
+.quiz-box {
+  border-left: 6px solid #22c55e;
+}
+
+.flashcard-box {
+  border-left: 6px solid #f59e0b;
+}
+
+.keyword-box {
+  border-left: 6px solid #ec4899;
+}
+
+/* =========================
+MARKDOWN STYLING
+========================= */
+
+.result-box strong {
+  color: #60a5fa;
+  font-weight: 700;
+}
+
+.result-box em {
+  color: #fbbf24;
+}
+
+.result-box h1,
+.result-box h2,
+.result-box h3,
+.result-box h4 {
+  color: white;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.result-box p {
+  margin-bottom: 12px;
+}
+
+.result-box ul,
+.result-box ol {
+  padding-left: 25px;
+}
+
+.result-box li {
+  margin-bottom: 10px;
+}
+
+.result-box code {
+  background: #1e293b;
+  color: #38bdf8;
+
+  padding: 3px 6px;
+
+  border-radius: 5px;
+}
+
+.result-box blockquote {
+  border-left: 4px solid #60a5fa;
+
+  padding-left: 15px;
+
+  margin-left: 0;
+
+  color: #cbd5e1;
+}
+
+.result-box table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.result-box th,
+.result-box td {
+  border: 1px solid #334155;
+  padding: 10px;
+}
+
+.result-box th {
+  background: #1e293b;
+}
+
+/* =========================
+SCROLLBAR
+========================= */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111827;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #374151;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .app-container {
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 2.5rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .result-box {
+    padding: 18px;
+  }
+
+  .button-group {
+    display: flex;
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+    margin: 6px 0;
+  }
+}
